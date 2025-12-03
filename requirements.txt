@@ -1,0 +1,10 @@
+torch
+torchvision
+ultralytics
+fastapi
+uvicorn
+streamlit
+pillow
+requests
+python-multipart
+opencv-python
